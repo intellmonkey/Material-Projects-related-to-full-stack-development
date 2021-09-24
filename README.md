@@ -5,6 +5,8 @@ Official Repository by for Hacktoberfest.
 
 Get your free T-shirt with us ;)
 
+![Opensource](https://img.shields.io/badge/openSource-%E2%9D%A4-blue) ![PR](https://img.shields.io/badge/PRs-welcome-green) ![hacktoberfest](https://img.shields.io/badge/Hacktoberfest-2021-red)
+
 # What is HacktoberFest
 Hacktoberfest is open to everyone in our global community. Whether you’re a developer, student learning to code, event host, or company of any size, you can help drive growth of open source and make positive contributions to an ever-growing community. All backgrounds and skill levels are encouraged to complete the challenge.
 
@@ -28,6 +30,3 @@ Hacktoberfest is open to everyone in our global community. Whether you’re a de
 
 
 
-![Opensource](https://img.shields.io/badge/openSource-%E2%9D%A4-blue)
-![PR](https://img.shields.io/badge/PRs-welcome-green)
-![hacktoberfest](https://img.shields.io/badge/Hacktoberfest-2021-red)
