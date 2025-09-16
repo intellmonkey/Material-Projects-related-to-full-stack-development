@@ -9,3 +9,6 @@ Welcome! 👋
 This is a public repository that includes content related to FullStack Development. You can find dsa codes, various projects written in different languages inside this repository.
 
 This repository **is not** a template **nor** a framework, it's a **collection of projects and study material**
+
+
+`If you have some questions in this project, feel free to reach out.`
